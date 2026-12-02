@@ -1,12 +1,12 @@
 {
-  "lastUpdated": "2026-11-25",
+  "lastUpdated": "2026-12-02",
   "season": "2026",
   "firstTeam": {
     "teamName": "上海海港",
-    "matchesPlayed": 40,
-    "record": "21胜9平10负",
-    "goalsFor": 80,
-    "goalsAgainst": 52,
+    "matchesPlayed": 41,
+    "record": "21胜9平11负",
+    "goalsFor": 81,
+    "goalsAgainst": 54,
     "topScorers": [
       {
         "rank": 1,
@@ -321,56 +321,6 @@
       },
       {
         "rank": 4,
-        "name": "李新翔",
-        "number": 49,
-        "goals": 6,
-        "details": [
-          {
-            "match": "第7轮",
-            "date": "2026-04-21",
-            "time": "57'",
-            "opponent": "重庆铜梁龙",
-            "type": "进球"
-          },
-          {
-            "match": "第13轮",
-            "date": "2026-05-19",
-            "time": "70'",
-            "opponent": "成都蓉城",
-            "type": "进球"
-          },
-          {
-            "match": "第16轮",
-            "date": "2026-06-27",
-            "time": "16'",
-            "opponent": "河南",
-            "type": "进球"
-          },
-          {
-            "match": "第20轮",
-            "date": "2026-07-25",
-            "time": "36'",
-            "opponent": "上海申花",
-            "type": "进球"
-          },
-          {
-            "match": "第18轮",
-            "date": "2026-08-19",
-            "time": "90'+1'",
-            "opponent": "大连英博",
-            "type": "进球"
-          },
-          {
-            "match": "第4轮",
-            "date": "2026-11-03",
-            "time": "86'",
-            "opponent": "纽卡斯尔喷气机",
-            "type": "进球"
-          }
-        ]
-      },
-      {
-        "rank": 5,
         "name": "刘祝润",
         "number": 33,
         "goals": 6,
@@ -415,6 +365,56 @@
             "date": "2026-11-24",
             "time": "31'",
             "opponent": "武里南联",
+            "type": "进球"
+          }
+        ]
+      },
+      {
+        "rank": 5,
+        "name": "李新翔",
+        "number": 49,
+        "goals": 6,
+        "details": [
+          {
+            "match": "第7轮",
+            "date": "2026-04-21",
+            "time": "57'",
+            "opponent": "重庆铜梁龙",
+            "type": "进球"
+          },
+          {
+            "match": "第13轮",
+            "date": "2026-05-19",
+            "time": "70'",
+            "opponent": "成都蓉城",
+            "type": "进球"
+          },
+          {
+            "match": "第16轮",
+            "date": "2026-06-27",
+            "time": "16'",
+            "opponent": "河南",
+            "type": "进球"
+          },
+          {
+            "match": "第20轮",
+            "date": "2026-07-25",
+            "time": "36'",
+            "opponent": "上海申花",
+            "type": "进球"
+          },
+          {
+            "match": "第18轮",
+            "date": "2026-08-19",
+            "time": "90'+1'",
+            "opponent": "大连英博",
+            "type": "进球"
+          },
+          {
+            "match": "第4轮",
+            "date": "2026-11-03",
+            "time": "86'",
+            "opponent": "纽卡斯尔喷气机",
             "type": "进球"
           }
         ]
@@ -544,6 +544,28 @@
       },
       {
         "rank": 10,
+        "name": "豪梅·格劳",
+        "number": 16,
+        "goals": 2,
+        "details": [
+          {
+            "match": "第1轮",
+            "date": "2026-09-15",
+            "time": "86'",
+            "opponent": "拉查武里",
+            "type": "进球"
+          },
+          {
+            "match": "第6轮",
+            "date": "2026-12-01",
+            "time": "90'+1'",
+            "opponent": "浦项制铁",
+            "type": "进球"
+          }
+        ]
+      },
+      {
+        "rank": 11,
         "name": "李帅",
         "number": 32,
         "goals": 1,
@@ -558,7 +580,7 @@
         ]
       },
       {
-        "rank": 11,
+        "rank": 12,
         "name": "加布里埃尔",
         "number": 11,
         "goals": 1,
@@ -573,7 +595,7 @@
         ]
       },
       {
-        "rank": 12,
+        "rank": 13,
         "name": "安永佳",
         "number": 14,
         "goals": 1,
@@ -588,7 +610,7 @@
         ]
       },
       {
-        "rank": 13,
+        "rank": 14,
         "name": "王燊超",
         "number": 4,
         "goals": 1,
@@ -603,7 +625,7 @@
         ]
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "张琳芃",
         "number": 5,
         "goals": 1,
@@ -618,7 +640,7 @@
         ]
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "张源",
         "number": 6,
         "goals": 1,
@@ -633,7 +655,7 @@
         ]
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "岳鑫",
         "number": 28,
         "goals": 1,
@@ -648,7 +670,7 @@
         ]
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "蒯纪闻",
         "number": 47,
         "goals": 1,
@@ -663,7 +685,7 @@
         ]
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "蒋光太",
         "number": 3,
         "goals": 1,
@@ -678,7 +700,7 @@
         ]
       },
       {
-        "rank": 19,
+        "rank": 20,
         "name": "奥斯卡·梅伦多",
         "number": 21,
         "goals": 1,
@@ -693,7 +715,7 @@
         ]
       },
       {
-        "rank": 20,
+        "rank": 21,
         "name": "米格尔·坎波斯",
         "number": 44,
         "goals": 1,
@@ -703,21 +725,6 @@
             "date": "2026-10-27",
             "time": "60'",
             "opponent": "河内公安",
-            "type": "进球"
-          }
-        ]
-      },
-      {
-        "rank": 21,
-        "name": "豪梅·格劳",
-        "number": 16,
-        "goals": 1,
-        "details": [
-          {
-            "match": "第1轮",
-            "date": "2026-09-15",
-            "time": "86'",
-            "opponent": "拉查武里",
             "type": "进球"
           }
         ]
@@ -926,6 +933,44 @@
       },
       {
         "rank": 5,
+        "name": "刘祝润",
+        "number": 33,
+        "assists": 5,
+        "details": [
+          {
+            "match": "第8轮",
+            "date": "2026-04-25",
+            "time": "46'",
+            "opponent": "武汉三镇"
+          },
+          {
+            "match": "第9轮",
+            "date": "2026-05-02",
+            "time": "47'",
+            "opponent": "青岛海牛"
+          },
+          {
+            "match": "第12轮",
+            "date": "2026-05-15",
+            "time": "22'",
+            "opponent": "浙江"
+          },
+          {
+            "match": "第18轮",
+            "date": "2026-08-19",
+            "time": "90'",
+            "opponent": "大连英博"
+          },
+          {
+            "match": "第6轮",
+            "date": "2026-12-01",
+            "time": "90'",
+            "opponent": "浦项制铁"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "name": "李帅",
         "number": 32,
         "assists": 5,
@@ -963,7 +1008,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "奥斯卡·梅伦多",
         "number": 21,
         "assists": 5,
@@ -997,38 +1042,6 @@
             "date": "2026-10-09",
             "time": "56'",
             "opponent": "浙江"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "name": "刘祝润",
-        "number": 33,
-        "assists": 4,
-        "details": [
-          {
-            "match": "第8轮",
-            "date": "2026-04-25",
-            "time": "46'",
-            "opponent": "武汉三镇"
-          },
-          {
-            "match": "第9轮",
-            "date": "2026-05-02",
-            "time": "47'",
-            "opponent": "青岛海牛"
-          },
-          {
-            "match": "第12轮",
-            "date": "2026-05-15",
-            "time": "22'",
-            "opponent": "浙江"
-          },
-          {
-            "match": "第18轮",
-            "date": "2026-08-19",
-            "time": "90'",
-            "opponent": "大连英博"
           }
         ]
       },
@@ -1152,26 +1165,6 @@
       },
       {
         "rank": 13,
-        "name": "豪梅·格劳",
-        "number": 16,
-        "assists": 2,
-        "details": [
-          {
-            "match": "第1轮",
-            "date": "2026-09-15",
-            "time": "45'",
-            "opponent": "拉查武里"
-          },
-          {
-            "match": "第3轮",
-            "date": "2026-10-27",
-            "time": "44'",
-            "opponent": "河内公安"
-          }
-        ]
-      },
-      {
-        "rank": 14,
         "name": "王振澳",
         "number": 19,
         "assists": 2,
@@ -1187,6 +1180,26 @@
             "date": "2026-11-24",
             "time": "50'",
             "opponent": "武里南联"
+          }
+        ]
+      },
+      {
+        "rank": 14,
+        "name": "豪梅·格劳",
+        "number": 16,
+        "assists": 2,
+        "details": [
+          {
+            "match": "第1轮",
+            "date": "2026-09-15",
+            "time": "45'",
+            "opponent": "拉查武里"
+          },
+          {
+            "match": "第3轮",
+            "date": "2026-10-27",
+            "time": "44'",
+            "opponent": "河内公安"
           }
         ]
       },
@@ -1236,6 +1249,77 @@
     "yellowCards": [
       {
         "rank": 1,
+        "name": "魏震",
+        "number": 13,
+        "yellowCards": 9,
+        "details": [
+          {
+            "match": "第13轮",
+            "date": "2026-05-19",
+            "time": "72'",
+            "opponent": "成都蓉城",
+            "reason": "上海海港魏震获得黄牌"
+          },
+          {
+            "match": "第15轮",
+            "date": "2026-05-29",
+            "time": "51'",
+            "opponent": "辽宁铁人",
+            "reason": "上海海港魏震获得黄牌"
+          },
+          {
+            "match": "第21轮",
+            "date": "2026-08-01",
+            "time": "45'",
+            "opponent": "山东泰山",
+            "reason": "上海海港魏震获得黄牌"
+          },
+          {
+            "match": "第18轮",
+            "date": "2026-08-19",
+            "time": "26'",
+            "opponent": "大连英博",
+            "reason": "上海海港魏震获得黄牌"
+          },
+          {
+            "match": "第27轮",
+            "date": "2026-10-09",
+            "time": "6'",
+            "opponent": "浙江",
+            "reason": "上海海港魏震推倒米特里策犯规领到黄牌"
+          },
+          {
+            "match": "第2轮",
+            "date": "2026-10-13",
+            "time": "45'",
+            "opponent": "大田韩亚市民",
+            "reason": "上海海港魏震因非体育行为领到黄牌"
+          },
+          {
+            "match": "第29轮",
+            "date": "2026-10-24",
+            "time": "70'",
+            "opponent": "天津津门虎",
+            "reason": "上海海港魏震犯规领到黄牌"
+          },
+          {
+            "match": "第5轮",
+            "date": "2026-11-24",
+            "time": "64'",
+            "opponent": "武里南联",
+            "reason": "上海海港魏震犯规/吃到黄牌"
+          },
+          {
+            "match": "第6轮",
+            "date": "2026-12-01",
+            "time": "48'",
+            "opponent": "浦项制铁",
+            "reason": "上海海港魏震犯规"
+          }
+        ]
+      },
+      {
+        "rank": 2,
         "name": "吾米提江",
         "number": 40,
         "yellowCards": 9,
@@ -1306,7 +1390,7 @@
         ]
       },
       {
-        "rank": 2,
+        "rank": 3,
         "name": "杨希",
         "number": 22,
         "yellowCards": 8,
@@ -1370,70 +1454,6 @@
         ]
       },
       {
-        "rank": 3,
-        "name": "魏震",
-        "number": 13,
-        "yellowCards": 8,
-        "details": [
-          {
-            "match": "第13轮",
-            "date": "2026-05-19",
-            "time": "72'",
-            "opponent": "成都蓉城",
-            "reason": "上海海港魏震获得黄牌"
-          },
-          {
-            "match": "第15轮",
-            "date": "2026-05-29",
-            "time": "51'",
-            "opponent": "辽宁铁人",
-            "reason": "上海海港魏震获得黄牌"
-          },
-          {
-            "match": "第21轮",
-            "date": "2026-08-01",
-            "time": "45'",
-            "opponent": "山东泰山",
-            "reason": "上海海港魏震获得黄牌"
-          },
-          {
-            "match": "第18轮",
-            "date": "2026-08-19",
-            "time": "26'",
-            "opponent": "大连英博",
-            "reason": "上海海港魏震获得黄牌"
-          },
-          {
-            "match": "第27轮",
-            "date": "2026-10-09",
-            "time": "6'",
-            "opponent": "浙江",
-            "reason": "上海海港魏震推倒米特里策犯规领到黄牌"
-          },
-          {
-            "match": "第2轮",
-            "date": "2026-10-13",
-            "time": "45'",
-            "opponent": "大田韩亚市民",
-            "reason": "上海海港魏震因非体育行为领到黄牌"
-          },
-          {
-            "match": "第29轮",
-            "date": "2026-10-24",
-            "time": "70'",
-            "opponent": "天津津门虎",
-            "reason": "上海海港魏震犯规领到黄牌"
-          },
-          {
-            "match": "第5轮",
-            "date": "2026-11-24",
-            "time": "64'",
-            "opponent": "武里南联",
-            "reason": "上海海港魏震犯规/吃到黄牌"
-          }
-        ]
-      },
-      {
         "rank": 4,
         "name": "刘祝润",
         "number": 33,
@@ -1478,6 +1498,49 @@
       },
       {
         "rank": 5,
+        "name": "李帅",
+        "number": 32,
+        "yellowCards": 5,
+        "details": [
+          {
+            "match": "第5轮",
+            "date": "2026-04-11",
+            "time": "99'",
+            "opponent": "上海申花",
+            "reason": "上海海港李帅获得黄牌"
+          },
+          {
+            "match": "第6轮",
+            "date": "2026-04-17",
+            "time": "81'",
+            "opponent": "山东泰山",
+            "reason": "上海海港李帅获得黄牌"
+          },
+          {
+            "match": "第13轮",
+            "date": "2026-05-19",
+            "time": "99'",
+            "opponent": "成都蓉城",
+            "reason": "上海海港李帅获得黄牌"
+          },
+          {
+            "match": "第4轮",
+            "date": "2026-11-03",
+            "time": "75'",
+            "opponent": "纽卡斯尔喷气机",
+            "reason": "上海海港李帅吃到黄牌"
+          },
+          {
+            "match": "第6轮",
+            "date": "2026-12-01",
+            "time": "41'",
+            "opponent": "浦项制铁",
+            "reason": "上海海港李帅犯规"
+          }
+        ]
+      },
+      {
+        "rank": 6,
         "name": "卢永涛",
         "number": 38,
         "yellowCards": 5,
@@ -1520,7 +1583,7 @@
         ]
       },
       {
-        "rank": 6,
+        "rank": 7,
         "name": "莱昂纳多",
         "number": 45,
         "yellowCards": 4,
@@ -1552,42 +1615,6 @@
             "time": "72'",
             "opponent": "天津津门虎",
             "reason": "上海海港莱昂纳多因不体育行为领到黄牌"
-          }
-        ]
-      },
-      {
-        "rank": 7,
-        "name": "李帅",
-        "number": 32,
-        "yellowCards": 4,
-        "details": [
-          {
-            "match": "第5轮",
-            "date": "2026-04-11",
-            "time": "99'",
-            "opponent": "上海申花",
-            "reason": "上海海港李帅获得黄牌"
-          },
-          {
-            "match": "第6轮",
-            "date": "2026-04-17",
-            "time": "81'",
-            "opponent": "山东泰山",
-            "reason": "上海海港李帅获得黄牌"
-          },
-          {
-            "match": "第13轮",
-            "date": "2026-05-19",
-            "time": "99'",
-            "opponent": "成都蓉城",
-            "reason": "上海海港李帅获得黄牌"
-          },
-          {
-            "match": "第4轮",
-            "date": "2026-11-03",
-            "time": "75'",
-            "opponent": "纽卡斯尔喷气机",
-            "reason": "上海海港李帅吃到黄牌"
           }
         ]
       },
@@ -1745,6 +1772,35 @@
       },
       {
         "rank": 13,
+        "name": "奥斯卡·梅伦多",
+        "number": 21,
+        "yellowCards": 3,
+        "details": [
+          {
+            "match": "第24轮",
+            "date": "2026-08-23",
+            "time": "60'",
+            "opponent": "青岛海牛",
+            "reason": "上海海港奥斯卡·梅伦多获得黄牌"
+          },
+          {
+            "match": "第28轮",
+            "date": "2026-10-18",
+            "time": "54'",
+            "opponent": "成都蓉城",
+            "reason": "上海海港奥斯卡·梅伦多犯规领到黄牌"
+          },
+          {
+            "match": "第6轮",
+            "date": "2026-12-01",
+            "time": "42'",
+            "opponent": "浦项制铁",
+            "reason": "上海海港奥斯卡·梅伦多犯规"
+          }
+        ]
+      },
+      {
+        "rank": 14,
         "name": "让克劳德",
         "number": 8,
         "yellowCards": 2,
@@ -1766,7 +1822,7 @@
         ]
       },
       {
-        "rank": 14,
+        "rank": 15,
         "name": "维塔尔",
         "number": 10,
         "yellowCards": 2,
@@ -1788,7 +1844,7 @@
         ]
       },
       {
-        "rank": 15,
+        "rank": 16,
         "name": "武磊",
         "number": 7,
         "yellowCards": 2,
@@ -1810,7 +1866,7 @@
         ]
       },
       {
-        "rank": 16,
+        "rank": 17,
         "name": "傅欢",
         "number": 23,
         "yellowCards": 2,
@@ -1832,7 +1888,7 @@
         ]
       },
       {
-        "rank": 17,
+        "rank": 18,
         "name": "鲍世蒙",
         "number": 31,
         "yellowCards": 2,
@@ -1854,7 +1910,7 @@
         ]
       },
       {
-        "rank": 18,
+        "rank": 19,
         "name": "杨世元",
         "number": 20,
         "yellowCards": 2,
@@ -1872,28 +1928,6 @@
             "time": "96'",
             "opponent": "成都蓉城",
             "reason": "上海海港杨世元获得黄牌"
-          }
-        ]
-      },
-      {
-        "rank": 19,
-        "name": "奥斯卡·梅伦多",
-        "number": 21,
-        "yellowCards": 2,
-        "details": [
-          {
-            "match": "第24轮",
-            "date": "2026-08-23",
-            "time": "60'",
-            "opponent": "青岛海牛",
-            "reason": "上海海港奥斯卡·梅伦多获得黄牌"
-          },
-          {
-            "match": "第28轮",
-            "date": "2026-10-18",
-            "time": "54'",
-            "opponent": "成都蓉城",
-            "reason": "上海海港奥斯卡·梅伦多犯规领到黄牌"
           }
         ]
       },
@@ -4054,10 +4088,10 @@
         "redCards": []
       },
       "亚足联冠军精英联赛": {
-        "matchesPlayed": 5,
-        "record": "3胜1平1负",
-        "goalsFor": 16,
-        "goalsAgainst": 11,
+        "matchesPlayed": 6,
+        "record": "3胜1平2负",
+        "goalsFor": 17,
+        "goalsAgainst": 13,
         "points": 10,
         "topScorers": [
           {
@@ -4126,6 +4160,28 @@
           },
           {
             "rank": 2,
+            "name": "豪梅·格劳",
+            "number": 16,
+            "goals": 2,
+            "details": [
+              {
+                "match": "第1轮",
+                "date": "2026-09-15",
+                "time": "86'",
+                "opponent": "拉查武里",
+                "type": "进球"
+              },
+              {
+                "match": "第6轮",
+                "date": "2026-12-01",
+                "time": "90'+1'",
+                "opponent": "浦项制铁",
+                "type": "进球"
+              }
+            ]
+          },
+          {
+            "rank": 3,
             "name": "莱昂纳多",
             "number": 45,
             "goals": 2,
@@ -4147,7 +4203,7 @@
             ]
           },
           {
-            "rank": 3,
+            "rank": 4,
             "name": "武磊",
             "number": 7,
             "goals": 1,
@@ -4162,7 +4218,7 @@
             ]
           },
           {
-            "rank": 4,
+            "rank": 5,
             "name": "米格尔·坎波斯",
             "number": 44,
             "goals": 1,
@@ -4177,37 +4233,7 @@
             ]
           },
           {
-            "rank": 5,
-            "name": "豪梅·格劳",
-            "number": 16,
-            "goals": 1,
-            "details": [
-              {
-                "match": "第1轮",
-                "date": "2026-09-15",
-                "time": "86'",
-                "opponent": "拉查武里",
-                "type": "进球"
-              }
-            ]
-          },
-          {
             "rank": 6,
-            "name": "李新翔",
-            "number": 49,
-            "goals": 1,
-            "details": [
-              {
-                "match": "第4轮",
-                "date": "2026-11-03",
-                "time": "86'",
-                "opponent": "纽卡斯尔喷气机",
-                "type": "进球"
-              }
-            ]
-          },
-          {
-            "rank": 7,
             "name": "刘祝润",
             "number": 33,
             "goals": 1,
@@ -4217,6 +4243,21 @@
                 "date": "2026-11-24",
                 "time": "31'",
                 "opponent": "武里南联",
+                "type": "进球"
+              }
+            ]
+          },
+          {
+            "rank": 7,
+            "name": "李新翔",
+            "number": 49,
+            "goals": 1,
+            "details": [
+              {
+                "match": "第4轮",
+                "date": "2026-11-03",
+                "time": "86'",
+                "opponent": "纽卡斯尔喷气机",
                 "type": "进球"
               }
             ]
@@ -4313,20 +4354,6 @@
           },
           {
             "rank": 6,
-            "name": "杨希",
-            "number": 22,
-            "assists": 1,
-            "details": [
-              {
-                "match": "第4轮",
-                "date": "2026-11-03",
-                "time": "86'",
-                "opponent": "纽卡斯尔喷气机"
-              }
-            ]
-          },
-          {
-            "rank": 7,
             "name": "王振澳",
             "number": 19,
             "assists": 1,
@@ -4338,6 +4365,34 @@
                 "opponent": "武里南联"
               }
             ]
+          },
+          {
+            "rank": 7,
+            "name": "刘祝润",
+            "number": 33,
+            "assists": 1,
+            "details": [
+              {
+                "match": "第6轮",
+                "date": "2026-12-01",
+                "time": "90'",
+                "opponent": "浦项制铁"
+              }
+            ]
+          },
+          {
+            "rank": 8,
+            "name": "杨希",
+            "number": 22,
+            "assists": 1,
+            "details": [
+              {
+                "match": "第4轮",
+                "date": "2026-11-03",
+                "time": "86'",
+                "opponent": "纽卡斯尔喷气机"
+              }
+            ]
           }
         ],
         "yellowCards": [
@@ -4345,7 +4400,7 @@
             "rank": 1,
             "name": "魏震",
             "number": 13,
-            "yellowCards": 2,
+            "yellowCards": 3,
             "details": [
               {
                 "match": "第2轮",
@@ -4360,11 +4415,40 @@
                 "time": "64'",
                 "opponent": "武里南联",
                 "reason": "上海海港魏震犯规/吃到黄牌"
+              },
+              {
+                "match": "第6轮",
+                "date": "2026-12-01",
+                "time": "48'",
+                "opponent": "浦项制铁",
+                "reason": "上海海港魏震犯规"
               }
             ]
           },
           {
             "rank": 2,
+            "name": "李帅",
+            "number": 32,
+            "yellowCards": 2,
+            "details": [
+              {
+                "match": "第4轮",
+                "date": "2026-11-03",
+                "time": "75'",
+                "opponent": "纽卡斯尔喷气机",
+                "reason": "上海海港李帅吃到黄牌"
+              },
+              {
+                "match": "第6轮",
+                "date": "2026-12-01",
+                "time": "41'",
+                "opponent": "浦项制铁",
+                "reason": "上海海港李帅犯规"
+              }
+            ]
+          },
+          {
+            "rank": 3,
             "name": "米格尔·坎波斯",
             "number": 44,
             "yellowCards": 1,
@@ -4379,7 +4463,7 @@
             ]
           },
           {
-            "rank": 3,
+            "rank": 4,
             "name": "豪梅·格劳",
             "number": 16,
             "yellowCards": 1,
@@ -4394,32 +4478,17 @@
             ]
           },
           {
-            "rank": 4,
-            "name": "李帅",
-            "number": 32,
-            "yellowCards": 1,
-            "details": [
-              {
-                "match": "第4轮",
-                "date": "2026-11-03",
-                "time": "75'",
-                "opponent": "纽卡斯尔喷气机",
-                "reason": "上海海港李帅吃到黄牌"
-              }
-            ]
-          },
-          {
             "rank": 5,
-            "name": "费雷拉",
-            "number": 44,
+            "name": "奥斯卡·梅伦多",
+            "number": 21,
             "yellowCards": 1,
             "details": [
               {
-                "match": "第5轮",
-                "date": "2026-11-24",
-                "time": "6'",
-                "opponent": "武里南联",
-                "reason": "上海海港费雷拉犯规/吃到黄牌"
+                "match": "第6轮",
+                "date": "2026-12-01",
+                "time": "42'",
+                "opponent": "浦项制铁",
+                "reason": "上海海港奥斯卡·梅伦多犯规"
               }
             ]
           },
@@ -4435,6 +4504,21 @@
                 "time": "72'",
                 "opponent": "武里南联",
                 "reason": "上海海港杨希犯规/吃到黄牌"
+              }
+            ]
+          },
+          {
+            "rank": 7,
+            "name": "费雷拉",
+            "number": 44,
+            "yellowCards": 1,
+            "details": [
+              {
+                "match": "第5轮",
+                "date": "2026-11-24",
+                "time": "6'",
+                "opponent": "武里南联",
+                "reason": "上海海港费雷拉犯规/吃到黄牌"
               }
             ]
           }

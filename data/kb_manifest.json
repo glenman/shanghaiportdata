@@ -9,33 +9,6 @@
     "itemCount": 1
   },
   {
-    "name": "goal_details.json",
-    "size": 630389,
-    "chunkCount": 1335,
-    "uploadTime": 1795598959367,
-    "isDefault": false,
-    "isJson": true,
-    "itemCount": 1335
-  },
-  {
-    "name": "history_schedule.json",
-    "size": 532048,
-    "chunkCount": 702,
-    "uploadTime": 1795598959396,
-    "isDefault": false,
-    "isJson": true,
-    "itemCount": 702
-  },
-  {
-    "name": "player_appearance_details.json",
-    "size": 1596445,
-    "chunkCount": 184,
-    "uploadTime": 1795598959432,
-    "isDefault": false,
-    "isJson": true,
-    "itemCount": 184
-  },
-  {
     "name": "player_history_stats.json",
     "size": 555016,
     "chunkCount": 223,
@@ -45,21 +18,48 @@
     "itemCount": 223
   },
   {
+    "name": "goal_details.json",
+    "size": 630302,
+    "chunkCount": 1335,
+    "uploadTime": 1795750292822,
+    "isDefault": false,
+    "isJson": true,
+    "itemCount": 1335
+  },
+  {
+    "name": "history_schedule.json",
+    "size": 532009,
+    "chunkCount": 702,
+    "uploadTime": 1795750292880,
+    "isDefault": false,
+    "isJson": true,
+    "itemCount": 702
+  },
+  {
+    "name": "player_appearance_details.json",
+    "size": 1587025,
+    "chunkCount": 184,
+    "uploadTime": 1795750293098,
+    "isDefault": false,
+    "isJson": true,
+    "itemCount": 184
+  },
+  {
     "name": "schedule.json",
     "size": 24927,
     "chunkCount": 44,
-    "uploadTime": 1795598959512,
+    "uploadTime": 1795750293103,
     "isDefault": false,
     "isJson": true,
     "itemCount": 44
   },
   {
     "name": "seasons.json",
-    "size": 49184,
-    "chunkCount": 50,
-    "uploadTime": 1795598959517,
+    "size": 50071,
+    "chunkCount": 51,
+    "uploadTime": 1795750293108,
     "isDefault": false,
     "isJson": true,
-    "itemCount": 50
+    "itemCount": 51
   }
 ]

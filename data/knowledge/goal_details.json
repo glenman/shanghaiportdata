@@ -23948,5 +23948,22 @@
     "match_result": "胜",
     "remark": "—",
     "id": 4273
+  },
+  {
+    "season": "2026",
+    "match_type": "亚冠精英联赛",
+    "goal_time": "90+1'",
+    "goal_player": "豪梅·格劳",
+    "assist_player": "刘祝润",
+    "create_player": "—",
+    "match_date_code": 20261201,
+    "match_name": "亚冠精英联赛第6轮",
+    "home_team": "浦项制铁",
+    "home_score": 2,
+    "away_score": 1,
+    "away_team": "上海海港",
+    "match_result": "负",
+    "remark": "—",
+    "id": 4274
   }
 ]

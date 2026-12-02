@@ -1042,9 +1042,22 @@
     "awayTeam": "上海海港",
     "venue": "浦项钢园球场",
     "city": "浦项",
-    "result": "-",
-    "status": "未开始",
-    "type": "亚冠"
+    "result": "2-1",
+    "status": "已结束",
+    "type": "亚冠",
+    "referee": "扎伊德·萨米尔·穆罕默德（伊拉克）",
+    "home_coach": "金成宰",
+    "away_coach": "凯文·穆斯卡特",
+    "attendance": 2320,
+    "scorers": {
+      "home": [
+        "安在俊",
+        "安在俊"
+      ],
+      "away": [
+        "豪梅·格劳"
+      ]
+    }
   },
   {
     "id": 50,
