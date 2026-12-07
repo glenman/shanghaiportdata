@@ -1,8 +1,8 @@
 {
   "description": "球员出场明细（球员为基准，逐场记录 match_id、首发/替补及出场时间；进球/点球/助攻/黄牌/红牌仅在大于0时标注）；match_id 对应 public/data/history_schedule.json 中的记录；仅收录实际出场记录（替补未登场/停赛不列入）；2006-2007中乙部分场次源表无逐场明细，以各球员2006赛季note标注汇总出场数；数据源：上海海港(含前身)历史出场汇总表(2006-2026).xlsx 明细页（经audit-20261108校准）",
   "matchIdSource": "public/data/history_schedule.json",
-  "totalPlayers": 185,
-  "totalAppearanceEntries": 10385,
+  "totalPlayers": 184,
+  "totalAppearanceEntries": 10401,
   "seasonRange": "2006-2026",
   "players": [
     {
@@ -11,8 +11,8 @@
       "position": "门将",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 543,
-        "knownMinutes": 48742
+        "knownAppearances": 544,
+        "knownMinutes": 48832
       },
       "seasons": [
         {
@@ -2877,6 +2877,12 @@
               "matchId": "M0703",
               "status": "首发",
               "minutes": 90
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 90,
+              "yellowCards": 1
             }
           ]
         }
@@ -6123,8 +6129,8 @@
       "position": "前锋",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 471,
-        "knownMinutes": 36991
+        "knownAppearances": 472,
+        "knownMinutes": 37003
       },
       "seasons": [
         {
@@ -8892,6 +8898,12 @@
               "matchId": "M0703",
               "status": "首发",
               "minutes": 45
+            },
+            {
+              "matchId": "M0704",
+              "status": "替补",
+              "minutes": 12,
+              "assists": 1
             }
           ]
         }
@@ -18878,8 +18890,8 @@
       "position": "后卫",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 231,
-        "knownMinutes": 17257
+        "knownAppearances": 232,
+        "knownMinutes": 17347
       },
       "seasons": [
         {
@@ -20139,6 +20151,12 @@
             },
             {
               "matchId": "M0703",
+              "status": "首发",
+              "minutes": 90,
+              "yellowCards": 1
+            },
+            {
+              "matchId": "M0704",
               "status": "首发",
               "minutes": 90,
               "yellowCards": 1
@@ -25674,8 +25692,8 @@
       "position": "后卫",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 129,
-        "knownMinutes": 10855
+        "knownAppearances": 130,
+        "knownMinutes": 10945
       },
       "seasons": [
         {
@@ -26373,6 +26391,11 @@
               "matchId": "M0699",
               "status": "首发",
               "minutes": 89
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 90
             }
           ]
         }
@@ -28706,8 +28729,8 @@
       "position": "后卫",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 139,
-        "knownMinutes": 9675
+        "knownAppearances": 140,
+        "knownMinutes": 9753
       },
       "seasons": [
         {
@@ -29471,6 +29494,12 @@
               "status": "首发",
               "minutes": 90,
               "yellowCards": 1
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 78,
+              "goals": 1
             }
           ]
         }
@@ -32757,13 +32786,13 @@
       ]
     },
     {
-      "name": "马特乌斯·维塔尔",
+      "name": "维塔尔",
       "birthDate": "1998-02-12",
       "position": "前卫",
       "nationality": "巴西",
       "records": {
-        "knownAppearances": 84,
-        "knownMinutes": 7041
+        "knownAppearances": 85,
+        "knownMinutes": 7126
       },
       "seasons": [
         {
@@ -33233,6 +33262,14 @@
               "matchId": "M0703",
               "status": "首发",
               "minutes": 66
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 85,
+              "goals": 1,
+              "assists": 1,
+              "yellowCards": 1
             }
           ]
         }
@@ -37946,8 +37983,8 @@
       "position": "前锋",
       "nationality": "巴西",
       "records": {
-        "knownAppearances": 73,
-        "knownMinutes": 5678
+        "knownAppearances": 74,
+        "knownMinutes": 5756
       },
       "seasons": [
         {
@@ -38382,6 +38419,12 @@
               "matchId": "M0703",
               "status": "首发",
               "minutes": 90
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 78,
+              "assists": 1
             }
           ]
         }
@@ -39599,13 +39642,13 @@
       ]
     },
     {
-      "name": "吾米提江.玉苏普",
+      "name": "吾米提江",
       "birthDate": "2004-02-28",
       "position": "后卫",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 63,
-        "knownMinutes": 5221
+        "knownAppearances": 64,
+        "knownMinutes": 5311
       },
       "seasons": [
         {
@@ -39947,6 +39990,11 @@
               "matchId": "M0703",
               "status": "首发",
               "minutes": 76
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 90
             }
           ]
         }
@@ -44006,8 +44054,8 @@
       "position": "前锋",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 89,
-        "knownMinutes": 3995
+        "knownAppearances": 90,
+        "knownMinutes": 4085
       },
       "seasons": [
         {
@@ -44519,6 +44567,12 @@
               "status": "替补",
               "minutes": 44,
               "assists": 1
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 90,
+              "goals": 2
             }
           ]
         }
@@ -48110,13 +48164,13 @@
       ]
     },
     {
-      "name": "梅伦多",
+      "name": "奥斯卡·梅伦多",
       "birthDate": "1997-08-23",
       "position": "中场",
       "nationality": "西班牙",
       "records": {
-        "knownAppearances": 43,
-        "knownMinutes": 3433
+        "knownAppearances": 44,
+        "knownMinutes": 3523
       },
       "seasons": [
         {
@@ -48356,6 +48410,11 @@
               "status": "首发",
               "minutes": 45,
               "yellowCards": 1
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 90
             }
           ]
         }
@@ -48629,8 +48688,8 @@
       "position": "后卫",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 39,
-        "knownMinutes": 3128
+        "knownAppearances": 40,
+        "knownMinutes": 3218
       },
       "seasons": [
         {
@@ -48855,6 +48914,12 @@
               "matchId": "M0703",
               "status": "首发",
               "minutes": 90
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 90,
+              "assists": 1
             }
           ]
         }
@@ -49725,7 +49790,7 @@
       "position": "前锋",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 65,
+        "knownAppearances": 66,
         "knownMinutes": 2570
       },
       "seasons": [
@@ -50092,6 +50157,11 @@
               "matchId": "M0703",
               "status": "替补",
               "minutes": 24
+            },
+            {
+              "matchId": "M0704",
+              "status": "替补",
+              "minutes": 0
             }
           ]
         }
@@ -51372,8 +51442,8 @@
       "position": "前锋",
       "nationality": "加纳",
       "records": {
-        "knownAppearances": 34,
-        "knownMinutes": 2605
+        "knownAppearances": 35,
+        "knownMinutes": 2695
       },
       "seasons": [
         {
@@ -51566,6 +51636,12 @@
               "matchId": "M0703",
               "status": "首发",
               "minutes": 66
+            },
+            {
+              "matchId": "M0704",
+              "status": "首发",
+              "minutes": 90,
+              "goals": 1
             }
           ]
         }
@@ -53113,13 +53189,13 @@
       ]
     },
     {
-      "name": "让·克劳德",
+      "name": "让克劳德",
       "birthDate": "2003-12-14",
       "position": "前锋",
       "nationality": "多哥",
       "records": {
-        "knownAppearances": 25,
-        "knownMinutes": 1627
+        "knownAppearances": 26,
+        "knownMinutes": 1717
       },
       "seasons": [
         {
@@ -53262,6 +53338,11 @@
               "matchId": "M0699",
               "status": "替补",
               "minutes": 1
+            },
+            {
+              "matchId": "M0703",
+              "status": "首发",
+              "minutes": 90
             }
           ]
         }
@@ -53658,7 +53739,7 @@
       "position": "前卫",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 40,
+        "knownAppearances": 41,
         "knownMinutes": 1383
       },
       "seasons": [
@@ -53881,6 +53962,11 @@
               "matchId": "M0702",
               "status": "替补",
               "minutes": 7
+            },
+            {
+              "matchId": "M0704",
+              "status": "替补",
+              "minutes": 0
             }
           ]
         }
@@ -56200,8 +56286,8 @@
       "position": "前卫",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 20,
-        "knownMinutes": 815
+        "knownAppearances": 21,
+        "knownMinutes": 820
       },
       "seasons": [
         {
@@ -56318,6 +56404,11 @@
               "matchId": "M0703",
               "status": "替补",
               "minutes": 44
+            },
+            {
+              "matchId": "M0704",
+              "status": "替补",
+              "minutes": 5
             }
           ]
         }
@@ -56442,8 +56533,8 @@
       "position": "后卫",
       "nationality": "中国",
       "records": {
-        "knownAppearances": 24,
-        "knownMinutes": 833
+        "knownAppearances": 25,
+        "knownMinutes": 845
       },
       "seasons": [
         {
@@ -56580,6 +56671,11 @@
               "matchId": "M0702",
               "status": "首发",
               "minutes": 90
+            },
+            {
+              "matchId": "M0704",
+              "status": "替补",
+              "minutes": 12
             }
           ]
         }
@@ -61401,29 +61497,6 @@
               "status": "首发",
               "minutes": 90,
               "yellowCards": 1
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "name": "让·克洛德",
-      "birthDate": "",
-      "position": "未知",
-      "nationality": "多哥",
-      "records": {
-        "knownAppearances": 1,
-        "knownMinutes": 90
-      },
-      "seasons": [
-        {
-          "season": "2026",
-          "team": "上海海港",
-          "appearances": [
-            {
-              "matchId": "M0703",
-              "status": "首发",
-              "minutes": 90
             }
           ]
         }

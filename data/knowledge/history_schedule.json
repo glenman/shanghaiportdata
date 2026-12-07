@@ -1,9 +1,9 @@
 {
   "summary": {
-    "totalMatches": 703,
-    "matchesPlayed": 701,
+    "totalMatches": 704,
+    "matchesPlayed": 702,
     "walkoverWins": 2,
-    "lastUpdated": "2026-12-02 14:35",
+    "lastUpdated": "2026-12-07 09:35",
     "note": "跨年赛事（亚冠）统一按起始年归入单一赛季（如2026/27归2026）；年初(1月)进行的足协杯按所属赛季归前一年；matchesPlayed为实际进行场次，walkoverWins为对手弃赛判胜场次（不计入战绩）",
     "bySeason": [
       {
@@ -233,9 +233,9 @@
         "中超联赛": 30,
         "亚冠联赛": 0,
         "亚冠精英联赛": 6,
-        "足协杯": 4,
+        "足协杯": 5,
         "超级杯": 1,
-        "total": 41
+        "total": 42
       }
     ]
   },
@@ -19452,6 +19452,37 @@
         ],
         "away": [
           "豪梅·格劳"
+        ]
+      }
+    },
+    {
+      "match_id": "M0704",
+      "season": "2026",
+      "match_type": "足协杯",
+      "match_name": "足协杯决赛",
+      "round": "决赛",
+      "date": "2026-12-06",
+      "home_team": "上海海港",
+      "away_team": "云南玉昆",
+      "result": "5-1",
+      "win_loss": "胜",
+      "venue": "苏州奥体中心体育场",
+      "referee": "马宁",
+      "home_coach": "凯文·穆斯卡特",
+      "away_coach": "乔迪",
+      "kickoff_time": "19:00",
+      "city": "苏州",
+      "attendance": 34578,
+      "scorers": {
+        "home": [
+          "李帅",
+          "维塔尔",
+          "刘祝润",
+          "安佩姆",
+          "刘祝润"
+        ],
+        "away": [
+          "奥斯卡"
         ]
       }
     }

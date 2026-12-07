@@ -1,15 +1,142 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-07",
   "season": "2026",
   "firstTeam": {
     "teamName": "上海海港",
-    "matchesPlayed": 41,
-    "record": "21胜9平11负",
-    "goalsFor": 81,
-    "goalsAgainst": 54,
+    "matchesPlayed": 42,
+    "record": "22胜9平11负",
+    "goalsFor": 86,
+    "goalsAgainst": 55,
     "topScorers": [
       {
         "rank": 1,
+        "name": "安佩姆",
+        "number": 17,
+        "goals": 17,
+        "details": [
+          {
+            "match": "第8轮",
+            "date": "2026-04-25",
+            "time": "46'",
+            "opponent": "武汉三镇",
+            "type": "进球"
+          },
+          {
+            "match": "第23轮",
+            "date": "2026-08-14",
+            "time": "55'",
+            "opponent": "武汉三镇",
+            "type": "进球"
+          },
+          {
+            "match": "第23轮",
+            "date": "2026-08-14",
+            "time": "59'",
+            "opponent": "武汉三镇",
+            "type": "进球"
+          },
+          {
+            "match": "第6轮",
+            "date": "2026-09-01",
+            "time": "22'",
+            "opponent": "山东泰山",
+            "type": "进球"
+          },
+          {
+            "match": "第1轮",
+            "date": "2026-09-15",
+            "time": "31'",
+            "opponent": "拉查武里",
+            "type": "进球"
+          },
+          {
+            "match": "第1轮",
+            "date": "2026-09-15",
+            "time": "36'",
+            "opponent": "拉查武里",
+            "type": "进球"
+          },
+          {
+            "match": "第1轮",
+            "date": "2026-09-15",
+            "time": "45'+1'",
+            "opponent": "拉查武里",
+            "type": "进球"
+          },
+          {
+            "match": "第27轮",
+            "date": "2026-10-09",
+            "time": "18'",
+            "opponent": "浙江",
+            "type": "进球"
+          },
+          {
+            "match": "第2轮",
+            "date": "2026-10-13",
+            "time": "49'",
+            "opponent": "大田韩亚市民",
+            "type": "进球"
+          },
+          {
+            "match": "第29轮",
+            "date": "2026-10-24",
+            "time": "45'",
+            "opponent": "天津津门虎",
+            "type": "进球"
+          },
+          {
+            "match": "第3轮",
+            "date": "2026-10-27",
+            "time": "44'",
+            "opponent": "河内公安",
+            "type": "进球"
+          },
+          {
+            "match": "第4轮",
+            "date": "2026-11-03",
+            "time": "51'",
+            "opponent": "纽卡斯尔喷气机",
+            "type": "进球"
+          },
+          {
+            "match": "第30轮",
+            "date": "2026-11-08",
+            "time": "30'",
+            "opponent": "辽宁铁人",
+            "type": "进球"
+          },
+          {
+            "match": "第30轮",
+            "date": "2026-11-08",
+            "time": "87'",
+            "opponent": "辽宁铁人",
+            "type": "进球"
+          },
+          {
+            "match": "第5轮",
+            "date": "2026-11-24",
+            "time": "50'",
+            "opponent": "武里南联",
+            "type": "进球"
+          },
+          {
+            "match": "第5轮",
+            "date": "2026-11-24",
+            "time": "69'",
+            "opponent": "武里南联",
+            "type": "进球"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "60'",
+            "opponent": "云南玉昆",
+            "type": "进球"
+          }
+        ]
+      },
+      {
+        "rank": 2,
         "name": "莱昂纳多",
         "number": 45,
         "goals": 16,
@@ -129,126 +256,6 @@
         ]
       },
       {
-        "rank": 2,
-        "name": "安佩姆",
-        "number": 17,
-        "goals": 16,
-        "details": [
-          {
-            "match": "第8轮",
-            "date": "2026-04-25",
-            "time": "46'",
-            "opponent": "武汉三镇",
-            "type": "进球"
-          },
-          {
-            "match": "第23轮",
-            "date": "2026-08-14",
-            "time": "55'",
-            "opponent": "武汉三镇",
-            "type": "进球"
-          },
-          {
-            "match": "第23轮",
-            "date": "2026-08-14",
-            "time": "59'",
-            "opponent": "武汉三镇",
-            "type": "进球"
-          },
-          {
-            "match": "第6轮",
-            "date": "2026-09-01",
-            "time": "22'",
-            "opponent": "山东泰山",
-            "type": "进球"
-          },
-          {
-            "match": "第1轮",
-            "date": "2026-09-15",
-            "time": "31'",
-            "opponent": "拉查武里",
-            "type": "进球"
-          },
-          {
-            "match": "第1轮",
-            "date": "2026-09-15",
-            "time": "36'",
-            "opponent": "拉查武里",
-            "type": "进球"
-          },
-          {
-            "match": "第1轮",
-            "date": "2026-09-15",
-            "time": "45'+1'",
-            "opponent": "拉查武里",
-            "type": "进球"
-          },
-          {
-            "match": "第27轮",
-            "date": "2026-10-09",
-            "time": "18'",
-            "opponent": "浙江",
-            "type": "进球"
-          },
-          {
-            "match": "第2轮",
-            "date": "2026-10-13",
-            "time": "49'",
-            "opponent": "大田韩亚市民",
-            "type": "进球"
-          },
-          {
-            "match": "第29轮",
-            "date": "2026-10-24",
-            "time": "45'",
-            "opponent": "天津津门虎",
-            "type": "进球"
-          },
-          {
-            "match": "第3轮",
-            "date": "2026-10-27",
-            "time": "44'",
-            "opponent": "河内公安",
-            "type": "进球"
-          },
-          {
-            "match": "第4轮",
-            "date": "2026-11-03",
-            "time": "51'",
-            "opponent": "纽卡斯尔喷气机",
-            "type": "进球"
-          },
-          {
-            "match": "第30轮",
-            "date": "2026-11-08",
-            "time": "30'",
-            "opponent": "辽宁铁人",
-            "type": "进球"
-          },
-          {
-            "match": "第30轮",
-            "date": "2026-11-08",
-            "time": "87'",
-            "opponent": "辽宁铁人",
-            "type": "进球"
-          },
-          {
-            "match": "第5轮",
-            "date": "2026-11-24",
-            "time": "50'",
-            "opponent": "武里南联",
-            "type": "进球"
-          },
-          {
-            "match": "第5轮",
-            "date": "2026-11-24",
-            "time": "69'",
-            "opponent": "武里南联",
-            "type": "进球"
-          }
-        ]
-      },
-      {
         "rank": 3,
         "name": "武磊",
         "number": 7,
@@ -323,7 +330,7 @@
         "rank": 4,
         "name": "刘祝润",
         "number": 33,
-        "goals": 6,
+        "goals": 8,
         "details": [
           {
             "match": "第8轮",
@@ -365,6 +372,20 @@
             "date": "2026-11-24",
             "time": "31'",
             "opponent": "武里南联",
+            "type": "进球"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "32'",
+            "opponent": "云南玉昆",
+            "type": "进球"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "81'",
+            "opponent": "云南玉昆",
             "type": "进球"
           }
         ]
@@ -457,6 +478,42 @@
       },
       {
         "rank": 7,
+        "name": "维塔尔",
+        "number": 10,
+        "goals": 4,
+        "details": [
+          {
+            "match": "第11轮",
+            "date": "2026-05-10",
+            "time": "45'",
+            "opponent": "北京国安",
+            "type": "点球"
+          },
+          {
+            "match": "第12轮",
+            "date": "2026-05-15",
+            "time": "22'",
+            "opponent": "浙江",
+            "type": "进球"
+          },
+          {
+            "match": "半决赛",
+            "date": "2026-11-20",
+            "time": "59'",
+            "opponent": "北京国安",
+            "type": "进球"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "17'",
+            "opponent": "云南玉昆",
+            "type": "进球"
+          }
+        ]
+      },
+      {
+        "rank": 8,
         "name": "杨希",
         "number": 22,
         "goals": 3,
@@ -485,7 +542,7 @@
         ]
       },
       {
-        "rank": 8,
+        "rank": 9,
         "name": "让克劳德",
         "number": 8,
         "goals": 3,
@@ -509,35 +566,6 @@
             "date": "2026-07-21",
             "time": "45'+2'",
             "opponent": "深圳新鹏城",
-            "type": "进球"
-          }
-        ]
-      },
-      {
-        "rank": 9,
-        "name": "维塔尔",
-        "number": 10,
-        "goals": 3,
-        "details": [
-          {
-            "match": "第11轮",
-            "date": "2026-05-10",
-            "time": "45'",
-            "opponent": "北京国安",
-            "type": "点球"
-          },
-          {
-            "match": "第12轮",
-            "date": "2026-05-15",
-            "time": "22'",
-            "opponent": "浙江",
-            "type": "进球"
-          },
-          {
-            "match": "半决赛",
-            "date": "2026-11-20",
-            "time": "59'",
-            "opponent": "北京国安",
             "type": "进球"
           }
         ]
@@ -568,13 +596,20 @@
         "rank": 11,
         "name": "李帅",
         "number": 32,
-        "goals": 1,
+        "goals": 2,
         "details": [
           {
             "match": "第15轮",
             "date": "2026-05-29",
             "time": "20'",
             "opponent": "辽宁铁人",
+            "type": "进球"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "14'",
+            "opponent": "云南玉昆",
             "type": "进球"
           }
         ]
@@ -735,7 +770,7 @@
         "rank": 1,
         "name": "莱昂纳多",
         "number": 45,
-        "assists": 9,
+        "assists": 10,
         "details": [
           {
             "match": "第13轮",
@@ -790,6 +825,12 @@
             "date": "2026-11-24",
             "time": "69'",
             "opponent": "武里南联"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "60'",
+            "opponent": "云南玉昆"
           }
         ]
       },
@@ -797,7 +838,7 @@
         "rank": 2,
         "name": "维塔尔",
         "number": 10,
-        "assists": 7,
+        "assists": 8,
         "details": [
           {
             "match": "第8轮",
@@ -840,6 +881,12 @@
             "date": "2026-10-18",
             "time": "83'",
             "opponent": "成都蓉城"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "32'",
+            "opponent": "云南玉昆"
           }
         ]
       },
@@ -847,7 +894,7 @@
         "rank": 3,
         "name": "杨希",
         "number": 22,
-        "assists": 6,
+        "assists": 7,
         "details": [
           {
             "match": "第1轮",
@@ -884,6 +931,12 @@
             "date": "2026-11-20",
             "time": "59'",
             "opponent": "北京国安"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "14'",
+            "opponent": "云南玉昆"
           }
         ]
       },
@@ -1081,7 +1134,7 @@
         "rank": 9,
         "name": "武磊",
         "number": 7,
-        "assists": 3,
+        "assists": 4,
         "details": [
           {
             "match": "第25轮",
@@ -1100,6 +1153,12 @@
             "date": "2026-11-08",
             "time": "45'",
             "opponent": "辽宁铁人"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "81'",
+            "opponent": "云南玉昆"
           }
         ]
       },
@@ -1251,7 +1310,7 @@
         "rank": 1,
         "name": "魏震",
         "number": 13,
-        "yellowCards": 9,
+        "yellowCards": 10,
         "details": [
           {
             "match": "第13轮",
@@ -1315,6 +1374,13 @@
             "time": "48'",
             "opponent": "浦项制铁",
             "reason": "上海海港魏震犯规"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "34'",
+            "opponent": "云南玉昆",
+            "reason": "上海海港魏震犯规"
           }
         ]
       },
@@ -1350,7 +1416,7 @@
             "date": "2026-06-27",
             "time": "35'",
             "opponent": "河南",
-            "reason": "上海海港吾米提江·玉素甫获得黄牌"
+            "reason": "上海海港吾米提江获得黄牌"
           },
           {
             "match": "第5轮",
@@ -1658,7 +1724,7 @@
         "rank": 9,
         "name": "颜骏凌",
         "number": 1,
-        "yellowCards": 3,
+        "yellowCards": 4,
         "details": [
           {
             "match": "第13轮",
@@ -1680,6 +1746,13 @@
             "time": "89'",
             "opponent": "成都蓉城",
             "reason": "上海海港颜骏凌因拖延比赛时间领到黄牌"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "63'",
+            "opponent": "云南玉昆",
+            "reason": "上海海港颜骏凌Delay of game"
           }
         ]
       },
@@ -1801,6 +1874,35 @@
       },
       {
         "rank": 14,
+        "name": "维塔尔",
+        "number": 10,
+        "yellowCards": 3,
+        "details": [
+          {
+            "match": "第6轮",
+            "date": "2026-04-17",
+            "time": "20'",
+            "opponent": "山东泰山",
+            "reason": "上海海港维塔尔获得黄牌"
+          },
+          {
+            "match": "第16轮",
+            "date": "2026-06-27",
+            "time": "26'",
+            "opponent": "河南",
+            "reason": "上海海港维塔尔获得黄牌"
+          },
+          {
+            "match": "决赛",
+            "date": "2026-12-06",
+            "time": "59'",
+            "opponent": "云南玉昆",
+            "reason": "上海海港维塔尔犯规"
+          }
+        ]
+      },
+      {
+        "rank": 15,
         "name": "让克劳德",
         "number": 8,
         "yellowCards": 2,
@@ -1818,28 +1920,6 @@
             "time": "19'",
             "opponent": "山东泰山",
             "reason": "上海海港让克劳德获得黄牌"
-          }
-        ]
-      },
-      {
-        "rank": 15,
-        "name": "维塔尔",
-        "number": 10,
-        "yellowCards": 2,
-        "details": [
-          {
-            "match": "第6轮",
-            "date": "2026-04-17",
-            "time": "20'",
-            "opponent": "山东泰山",
-            "reason": "上海海港维塔尔获得黄牌"
-          },
-          {
-            "match": "第16轮",
-            "date": "2026-06-27",
-            "time": "26'",
-            "opponent": "河南",
-            "reason": "上海海港马特乌斯·维塔尔获得黄牌"
           }
         ]
       },
@@ -2064,7 +2144,7 @@
             "date": "2026-05-02",
             "time": "63'",
             "opponent": "青岛海牛",
-            "reason": "上海海港吾米提江·玉素甫获得第二张黄牌被罚下"
+            "reason": "上海海港吾米提江获得第二张黄牌被罚下"
           }
         ]
       },
@@ -3134,7 +3214,7 @@
                 "date": "2026-06-27",
                 "time": "35'",
                 "opponent": "河南",
-                "reason": "上海海港吾米提江·玉素甫获得黄牌"
+                "reason": "上海海港吾米提江获得黄牌"
               },
               {
                 "match": "第21轮",
@@ -3581,7 +3661,7 @@
                 "date": "2026-06-27",
                 "time": "26'",
                 "opponent": "河南",
-                "reason": "上海海港马特乌斯·维塔尔获得黄牌"
+                "reason": "上海海港维塔尔获得黄牌"
               }
             ]
           },
@@ -3783,7 +3863,7 @@
                 "date": "2026-05-02",
                 "time": "63'",
                 "opponent": "青岛海牛",
-                "reason": "上海海港吾米提江·玉素甫获得第二张黄牌被罚下"
+                "reason": "上海海港吾米提江获得第二张黄牌被罚下"
               }
             ]
           },
@@ -3820,17 +3900,17 @@
         ]
       },
       "中国足球协会杯": {
-        "matchesPlayed": 4,
-        "record": "4胜0平0负",
-        "goalsFor": 8,
-        "goalsAgainst": 2,
+        "matchesPlayed": 5,
+        "record": "5胜0平0负",
+        "goalsFor": 13,
+        "goalsAgainst": 3,
         "points": 0,
         "topScorers": [
           {
             "rank": 1,
             "name": "刘祝润",
             "number": 33,
-            "goals": 2,
+            "goals": 4,
             "details": [
               {
                 "match": "第4轮",
@@ -3845,11 +3925,69 @@
                 "time": "18'",
                 "opponent": "山东泰山",
                 "type": "进球"
+              },
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "32'",
+                "opponent": "云南玉昆",
+                "type": "进球"
+              },
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "81'",
+                "opponent": "云南玉昆",
+                "type": "进球"
               }
             ]
           },
           {
             "rank": 2,
+            "name": "维塔尔",
+            "number": 10,
+            "goals": 2,
+            "details": [
+              {
+                "match": "半决赛",
+                "date": "2026-11-20",
+                "time": "59'",
+                "opponent": "北京国安",
+                "type": "进球"
+              },
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "17'",
+                "opponent": "云南玉昆",
+                "type": "进球"
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "name": "安佩姆",
+            "number": 17,
+            "goals": 2,
+            "details": [
+              {
+                "match": "第6轮",
+                "date": "2026-09-01",
+                "time": "22'",
+                "opponent": "山东泰山",
+                "type": "进球"
+              },
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "60'",
+                "opponent": "云南玉昆",
+                "type": "进球"
+              }
+            ]
+          },
+          {
+            "rank": 4,
             "name": "张琳芃",
             "number": 5,
             "goals": 1,
@@ -3864,7 +4002,7 @@
             ]
           },
           {
-            "rank": 3,
+            "rank": 5,
             "name": "让克劳德",
             "number": 8,
             "goals": 1,
@@ -3874,36 +4012,6 @@
                 "date": "2026-07-21",
                 "time": "45'+2'",
                 "opponent": "深圳新鹏城",
-                "type": "进球"
-              }
-            ]
-          },
-          {
-            "rank": 4,
-            "name": "维塔尔",
-            "number": 10,
-            "goals": 1,
-            "details": [
-              {
-                "match": "半决赛",
-                "date": "2026-11-20",
-                "time": "59'",
-                "opponent": "北京国安",
-                "type": "进球"
-              }
-            ]
-          },
-          {
-            "rank": 5,
-            "name": "安佩姆",
-            "number": 17,
-            "goals": 1,
-            "details": [
-              {
-                "match": "第6轮",
-                "date": "2026-09-01",
-                "time": "22'",
-                "opponent": "山东泰山",
                 "type": "进球"
               }
             ]
@@ -3937,6 +4045,21 @@
                 "type": "点球"
               }
             ]
+          },
+          {
+            "rank": 8,
+            "name": "李帅",
+            "number": 32,
+            "goals": 1,
+            "details": [
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "14'",
+                "opponent": "云南玉昆",
+                "type": "进球"
+              }
+            ]
           }
         ],
         "topAssists": [
@@ -3944,7 +4067,7 @@
             "rank": 1,
             "name": "杨希",
             "number": 22,
-            "assists": 2,
+            "assists": 3,
             "details": [
               {
                 "match": "第6轮",
@@ -3957,11 +4080,57 @@
                 "date": "2026-11-20",
                 "time": "59'",
                 "opponent": "北京国安"
+              },
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "14'",
+                "opponent": "云南玉昆"
               }
             ]
           },
           {
             "rank": 2,
+            "name": "维塔尔",
+            "number": 10,
+            "assists": 2,
+            "details": [
+              {
+                "match": "第5轮",
+                "date": "2026-07-21",
+                "time": "45'",
+                "opponent": "深圳新鹏城"
+              },
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "32'",
+                "opponent": "云南玉昆"
+              }
+            ]
+          },
+          {
+            "rank": 3,
+            "name": "莱昂纳多",
+            "number": 45,
+            "assists": 2,
+            "details": [
+              {
+                "match": "第6轮",
+                "date": "2026-09-01",
+                "time": "22'",
+                "opponent": "山东泰山"
+              },
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "60'",
+                "opponent": "云南玉昆"
+              }
+            ]
+          },
+          {
+            "rank": 4,
             "name": "李帅",
             "number": 32,
             "assists": 1,
@@ -3975,7 +4144,7 @@
             ]
           },
           {
-            "rank": 3,
+            "rank": 5,
             "name": "王振澳",
             "number": 19,
             "assists": 1,
@@ -3989,7 +4158,7 @@
             ]
           },
           {
-            "rank": 4,
+            "rank": 6,
             "name": "李新翔",
             "number": 49,
             "assists": 1,
@@ -4003,30 +4172,16 @@
             ]
           },
           {
-            "rank": 5,
-            "name": "维塔尔",
-            "number": 10,
+            "rank": 7,
+            "name": "武磊",
+            "number": 7,
             "assists": 1,
             "details": [
               {
-                "match": "第5轮",
-                "date": "2026-07-21",
-                "time": "45'",
-                "opponent": "深圳新鹏城"
-              }
-            ]
-          },
-          {
-            "rank": 6,
-            "name": "莱昂纳多",
-            "number": 45,
-            "assists": 1,
-            "details": [
-              {
-                "match": "第6轮",
-                "date": "2026-09-01",
-                "time": "22'",
-                "opponent": "山东泰山"
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "81'",
+                "opponent": "云南玉昆"
               }
             ]
           }
@@ -4081,6 +4236,51 @@
                 "time": "19'",
                 "opponent": "北京国安",
                 "reason": "上海海港杨希犯规（页面截图显示黄牌）"
+              }
+            ]
+          },
+          {
+            "rank": 4,
+            "name": "维塔尔",
+            "number": 10,
+            "yellowCards": 1,
+            "details": [
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "59'",
+                "opponent": "云南玉昆",
+                "reason": "上海海港维塔尔犯规"
+              }
+            ]
+          },
+          {
+            "rank": 5,
+            "name": "魏震",
+            "number": 13,
+            "yellowCards": 1,
+            "details": [
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "34'",
+                "opponent": "云南玉昆",
+                "reason": "上海海港魏震犯规"
+              }
+            ]
+          },
+          {
+            "rank": 6,
+            "name": "颜骏凌",
+            "number": 1,
+            "yellowCards": 1,
+            "details": [
+              {
+                "match": "决赛",
+                "date": "2026-12-06",
+                "time": "63'",
+                "opponent": "云南玉昆",
+                "reason": "上海海港颜骏凌Delay of game"
               }
             ]
           }
